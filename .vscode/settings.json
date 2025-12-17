@@ -1,0 +1,6 @@
+{
+    "chat.agent.enabled": true,
+    "chat.commandCenter.enabled": false,
+    "telemetry.feedback.enabled": false,
+    "workbench.commandPalette.experimental.askChatLocation": "chatView"
+}
